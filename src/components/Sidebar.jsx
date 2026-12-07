@@ -71,7 +71,7 @@ const Sidebar = () => {
         {!isCollapsed && (
           <div>
             <h1 className="text-xl font-bold text-white tracking-wide">
-              Marine<span className="text-orange-500">Panel</span>
+              Trend<span className="text-orange-500">beam</span>
             </h1>
             <p className="text-xs text-gray-500 mt-1">Admin Dashboard</p>
           </div>
@@ -167,7 +167,7 @@ const Sidebar = () => {
       {/* FOOTER */}
       {!isCollapsed && (
         <div className="px-6 py-3 text-xs text-gray-500 text-center">
-          © {new Date().getFullYear()} MarinePanel
+          © {new Date().getFullYear()} Trendbeam 
         </div>
       )}
     </aside>
