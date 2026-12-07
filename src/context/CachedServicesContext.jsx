@@ -20,7 +20,7 @@ fetch on child panel domains.
 ===================================================== */
 const detectDomainType = async () => {
   const host = window.location.hostname;
-  const mainDomain = "marinepanel.online";
+  const mainDomain = "trendbeam.site";
 
   if (
     host === mainDomain ||
