@@ -7,7 +7,7 @@ import { useReseller } from "../context/ResellerContext";
 import { useChildPanel } from "../context/ChildPanelContext";
 import { useCachedServices } from "../context/CachedServicesContext";
 
-const MAIN_API_URL = "https://marinepanel.online/api/v2";
+const MAIN_API_URL = "https://trendbeam.site/api/v2";
 
 const CodeBlock = ({ code, accent }) => {
   const [copied, setCopied] = useState(false);
