@@ -8,7 +8,7 @@ import { useAuth } from "./AuthContext";
 
 const ServicesContext = createContext();
 
-const MAIN_DOMAIN = "marinepanel.online";
+const MAIN_DOMAIN = "trendbeam.site";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
