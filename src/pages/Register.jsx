@@ -42,7 +42,7 @@ const Register = () => {
           themeColor: reseller.themeColor || "#f97316",
         }
       : {
-          brandName: "MarinePanel",
+          brandName: "Trendbeam",
           logo: null,
           themeColor: "#ff6b00",
         };
