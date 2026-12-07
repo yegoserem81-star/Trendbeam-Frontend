@@ -20,10 +20,10 @@ const normalizeBranding = (data = {}) => ({
 });
 
 const DEFAULT_BRANDING = {
-  brandName:  "MarinePanel",
+  brandName:  "Trendbeam",
   logo:       null,
   themeColor: "#f97316",
-  domain:     "marinepanel.online",
+  domain:     "trendbeam.site",
   support: {
     whatsapp:        "",
     telegram:        "",
