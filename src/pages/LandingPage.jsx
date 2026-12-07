@@ -94,7 +94,7 @@ const LandingPage = () => {
         </div>
 
         <h1 className="text-5xl md:text-6xl font-bold mb-4 drop-shadow-lg">
-          Welcome to MarinePanel
+          Welcome to Trendbeam 
         </h1>
         <p className="text-lg md:text-xl mb-10 max-w-2xl drop-shadow-md">
           Grow your social media accounts effortlessly with our SMM panel. Fast, secure, and reliable services for likes, views, followers, and more.
