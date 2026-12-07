@@ -142,7 +142,7 @@ export default function MainLogin() {
           >
             M
           </div>
-          <span className="text-white text-lg font-bold tracking-tight">MarinePanel</span>
+          <span className="text-white text-lg font-bold tracking-tight">Trendbeam</span>
           <span className="ml-2 text-[10px] font-semibold px-2 py-0.5 rounded-full border"
             style={{ color: BRAND, borderColor: `${BRAND}50`, background: `${BRAND}15` }}>
             PRO
