@@ -5,7 +5,7 @@ let socket;
 export const connectSocket = (authContext, servicesContext) => {
   if (socket) return socket;
 
-  socket = io("https://marinepanel-backend.onrender.com", {
+  socket = io("https://trendbeam-backend.onrender.com", {
     transports: ["websocket"],
     reconnection: true,
   });
