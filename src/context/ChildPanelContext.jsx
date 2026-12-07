@@ -40,7 +40,7 @@ import API from "../api/axios";
 /* ============================================================
    CONSTANTS
 ============================================================ */
-const MAIN_DOMAIN = "marinepanel.online";
+const MAIN_DOMAIN = "trendbeam.site";
 
 /* ============================================================
    DOMAIN HELPERS
