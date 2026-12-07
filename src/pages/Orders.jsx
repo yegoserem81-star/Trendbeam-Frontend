@@ -13,7 +13,7 @@ import { useCurrency } from "../context/CurrencyContext";
 
 const baseURL =
   import.meta.env.VITE_API_URL?.replace("/api", "") ||
-  "https://marinepanel-backend.onrender.com";
+  "https://trendbeam-backend.onrender.com";
 
 const socket = io(baseURL, { transports: ["websocket"] });
 
