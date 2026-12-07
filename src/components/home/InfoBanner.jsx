@@ -10,7 +10,7 @@ const InfoBanner = () => {
     hostname === "www.trendbeam.site";
 
   // ❌ Hide on reseller domains
-  if (!isTrendbeam) {
+  if (!isMainPanel) {
     return null;
   }
 
