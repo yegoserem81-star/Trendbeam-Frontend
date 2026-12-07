@@ -1,4 +1,4 @@
-const MAIN_DOMAIN = "marinepanel.online";
+const MAIN_DOMAIN = "trendbeam.site";
 
 export const getResellerSlug = () => {
   const host = window.location.hostname;
