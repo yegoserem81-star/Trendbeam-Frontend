@@ -61,7 +61,7 @@ const Header = () => {
           themeColor: childPanel.themeColor || "#1e40af",
         }
       : reseller || {
-          brandName: "Marine Panel",
+          brandName: "Trendbeam",
           logo: null,
           themeColor: "#ff6b00",
         };
