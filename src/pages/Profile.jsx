@@ -10,7 +10,7 @@ import { useCachedServices } from "../context/CachedServicesContext";
 import { useChildPanel } from "../context/ChildPanelContext";
 import { useReseller } from "../context/ResellerContext";
 
-const MAIN_API_URL = "https://marinepanel.online/api/v2";
+const MAIN_API_URL = "https://trendbeam.site/api/v2";
 
 const Profile = () => {
   const { user, logout } = useAuth();
@@ -27,10 +27,10 @@ const Profile = () => {
   ===================================================== */
   const brandDomain =
     domainType === "childPanel" && childPanel
-      ? childPanel.domain || "marinepanel.online"
+      ? childPanel.domain || "trendbeam.site"
       : domainType === "reseller" && reseller
-      ? reseller.domain || "marinepanel.online"
-      : "marinepanel.online";
+      ? reseller.domain || "trendbeam.site"
+      : "trendbeam.site";
 
   const apiUrl =
     domainType === "main" ? MAIN_API_URL : `https://${brandDomain}/api/v2`;
